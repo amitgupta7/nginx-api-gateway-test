@@ -1,0 +1,24 @@
+{
+  "v1": {
+    "openai/gpt-oss-20b": {
+      "svc_url": "http://192.168.0.233:32443/v1/"
+    },
+    "RedHatAI/Mistral-Nemo-Instruct-2407-FP8": {
+      "svc_url": "http://192.168.0.233:32445/v1/"
+    },
+    "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8": {
+      "svc_url": "http://192.168.0.233:32444/v1/"
+    }
+  }, 
+  "v2": {
+    "openai/gpt-oss-20b": {
+      "svc_url": "http://192.168.0.233:31443/v1/"
+    },
+    "RedHatAI/Mistral-Nemo-Instruct-2407-FP8": {
+      "svc_url": "http://192.168.0.233:31445/v1/"
+    },
+    "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8": {
+      "svc_url": "http://192.168.0.233:31444/v1/"
+    }
+  }
+}

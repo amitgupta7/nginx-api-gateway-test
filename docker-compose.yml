@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  api-gateway:
+    image: nginx:latest
+    container_name: api-gateway
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./model-mappings.json:/etc/nginx/model-mappings.json
+      - ./htpasswd:/etc/nginx/.htpasswd
+      - ./njs:/etc/nginx/njs
+    restart: unless-stopped
