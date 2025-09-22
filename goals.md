@@ -14,13 +14,13 @@ $ curl http://<api-gateway-host>/v2/chat/completions \
   "messages": [
     {
       "role": "user",
-      "content": "I want to create an application that allows users to start docker container service on my backend infrastructure for Jupiter notebooks. After the user has specified the requirements, the container is spun up, and a unique URL prefix is generated to access the Jupyter notebook ui. I do not need authentication. Ask any other question to clarify requirements"
-    }
-  ],
-  "temperature": 0.6,
-  "top_p": 0.95,
-  "max_tokens": 4000
-}'
+        "content": "I want to create an application that allows users to start docker container service on my backend infrastructure for Jupiter notebooks. After the user has specified the requirements, the container is spun up, and a unique URL prefix is generated to access the Jupyter notebook ui. I do not need authentication. Ask any other question to clarify requirements"
+      }
+    ],
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "max_tokens": 4000
+  }'
 
 svc_url (from model-mappings.json for "v2"->"RedHatAI/Mistral-Nemo-Instruct-2407-FP8"):
  "http://192.168.0.233:31445/v1/"
